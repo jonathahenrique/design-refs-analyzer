@@ -1,0 +1,19 @@
+{
+  "name": "design-refs-analyzer",
+  "version": "1.0.0",
+  "description": "Analisa pasta com refs visuais e produz inventário + análise estruturada + HTML report filtrável. Cross-platform.",
+  "main": "inventory.js",
+  "scripts": {
+    "inventory": "node inventory.js",
+    "report": "node build-report.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "image-size": "^1.1.1"
+  },
+  "author": "",
+  "license": "MIT",
+  "private": true
+}
